@@ -1,0 +1,38 @@
+export const products = [
+  {
+    id: 1,
+    name: "Premium Sneakers",
+    price: 3999,
+    image: "/images/shoe.jpg",
+    rating: 4.9,
+    description: "Premium quality sneakers designed for everyday comfort and style.",
+    discount: "20% OFF",
+  },
+  {
+    id: 2,
+    name: "Luxury Handbag",
+    price: 2799,
+    image: "/images/bag.jpg",
+    rating: 4.8,
+    description: "Elegant handbag made with premium materials for daily use.",
+    discount: "15% OFF",
+  },
+  {
+    id: 3,
+    name: "Classic Blazer",
+    price: 4999,
+    image: "/images/blazzer.jpg",
+    rating: 4.7,
+    description: "Modern tailored blazer for formal and casual occasions.",
+    discount: "30% OFF",
+  },
+  {
+    id: 4,
+    name: "Shopping Collection",
+    price: 1999,
+    image: "/images/shopping.jpg",
+    rating: 4.6,
+    description: "Latest fashion collection with premium quality products.",
+    discount: "10% OFF",
+  },
+];
