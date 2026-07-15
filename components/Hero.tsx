@@ -32,12 +32,12 @@ export default function Hero() {
           <div className="flex justify-center">
 
             <Image
-              src="/hero.png"
-              alt="Hero"
-              width={600}
-              height={650}
-              className="rounded-3xl"
-            />
+  src="/images/model.jpeg"
+  alt="Luxury Fashion"
+  width={600}
+  height={650}
+  className="rounded-3xl"
+/>
 
           </div>
 
